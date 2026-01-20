@@ -1,0 +1,7 @@
+{
+  "name": "Elite Performance G.O.A.T. Suite",
+  "description": "A high-end productivity and performance suite inspired by elite athletes, featuring AI coaching, workout tracking, tactical training, and advanced vision tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
